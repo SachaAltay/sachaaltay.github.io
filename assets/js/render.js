@@ -43,6 +43,8 @@ function renderFeaturedTalks(containerId) {
     var thumbUrl = "https://img.youtube.com/vi/" + talk.youtubeId + "/" + quality + ".jpg";
     var startSec = talk.start || 0;
     var videoUrl = "https://www.youtube.com/watch?v=" + talk.youtubeId + "&t=" + startSec + "s";
+    // Non-YouTube videos (e.g. Instagram reels): explicit url + local thumbnail
+    if (talk.url) { videoUrl = talk.url; thumbUrl = talk.thumb; }
 
     card.innerHTML =
       "<a href='" + videoUrl + "' target='_blank' rel='noopener'>" +

@@ -18,6 +18,13 @@ const SITE_DATA = {
   // === FEATURED TALKS (YouTube videos for the landing section) ===
   featuredTalks: [
     {
+      title: "Will AI Cause an Explosion of Fake News?",
+      venue: "France 3 Nouvelle-Aquitaine, Instagram",
+      year: 2026,
+      url: "https://www.instagram.com/reel/Dgnqya7KtJx/",
+      thumb: "assets/img/talk_france3_tribunes_2026.jpg"
+    },
+    {
       title: "AI and Disinformation",
       venue: "Hi! PARIS Meet-Up, Station F",
       year: 2026,
