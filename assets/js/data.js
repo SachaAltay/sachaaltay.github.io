@@ -734,7 +734,7 @@ const SITE_DATA = {
 
   // === OUTREACH: PRESS MENTIONS ===
   pressMentions: [
-    { year: 2026, month: 12, title: "Will AI cause an explosion of fake news? (video)", outlet: "France 3 Nouvelle-Aquitaine", url: "https://www.instagram.com/reel/Dgnqya7KtJx/" },
+    { year: 2026, month: 12, title: "Will AI cause an explosion of fake news? (video)", outlet: "France 3 Nouvelle-Aquitaine", logoDomain: "france.tv", url: "https://www.instagram.com/reel/Dgnqya7KtJx/" },
     { year: 2026, title: "Foreign interference in French election campaigns", outlet: "RTS", url: "https://www.rts.ch/audio-podcast/2026/audio/presidentielle-2027-le-parquet-de-paris-enquete-sur-des-soupcons-d-ingerence-dans-les-campagnes-electorales-29332154.html" },
     { year: 2026, title: "Conflict chambers, not echo chambers, on social media", outlet: "Verificat", url: "https://www.verificat.cat/no-son-cambres-deco-son-cambres-de-conflicte-per-que-ens-polaritzen-les-xarxes-socials/" },
     { year: 2026, title: "AI agent swarms in elections", outlet: "NZZ", url: "https://www.nzz.ch/technologie/schwaerme-aus-ki-agenten-koennten-schon-bald-demokratische-wahlen-beeinflussen-warnen-prominente-experten-wirklich-ld.1921487" },

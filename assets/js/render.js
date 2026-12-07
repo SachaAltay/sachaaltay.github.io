@@ -102,7 +102,8 @@ function renderPressCarousel(container) {
     var card = document.createElement("div");
     card.className = "press-card";
 
-    var favicon = item.url ? faviconUrl(item.url) : "";
+    // logoDomain: show the outlet's logo when the link points to a platform (e.g. an Instagram reel)
+    var favicon = item.logoDomain ? faviconUrl("https://" + item.logoDomain) : (item.url ? faviconUrl(item.url) : "");
     var inner =
       (favicon ? "<img class='press-favicon' src='" + favicon + "' alt='' loading='lazy'>" : "") +
       "<div class='press-card-body'>" +
