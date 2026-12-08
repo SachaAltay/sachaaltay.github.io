@@ -55,6 +55,12 @@ const SITE_DATA = {
       youtubeId: "ve1SFGcriV4"
     },
     {
+      title: "France 2027: A \u201cTrumpified\u201d Political Life? (panel, in French)",
+      venue: "Tribunes de la presse, Bordeaux",
+      year: 2026,
+      youtubeId: "liKUQVxs6l8"
+    },
+    {
       title: "Reframing AI in the Digital Public Sphere",
       venue: "Knight First Amendment Institute",
       year: 2025,
@@ -769,7 +775,7 @@ const SITE_DATA = {
 
   // === OUTREACH: PANELS & PUBLIC TALKS ===
   panelsAndPublicTalks: [
-    { year: 2026, text: "France 2027: A \u201cTrumpified\u201d Political Life?", venue: "Tribunes de la presse, Bordeaux" },
+    { year: 2026, text: "France 2027: A \u201cTrumpified\u201d Political Life?", venue: "Tribunes de la presse, Bordeaux", url: "https://www.youtube.com/watch?v=liKUQVxs6l8" },
     { year: 2026, text: "AI, a Tool for Disinformation?", venue: "Tribunes de la presse, Bordeaux" },
     { year: 2026, text: "Beyond the psychology of disinformation", venue: "EDMO Training" },
     { year: 2026, text: "Round Table: New Technologies and the Fight Against Disinformation", venue: "AFR-PsyPol" },
