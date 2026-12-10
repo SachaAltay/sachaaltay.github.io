@@ -604,6 +604,13 @@ const SITE_DATA = {
   workingPapers: [
     {
       year: 2026,
+      authors: "Kunst, J. R., Schroeder, D. T., Abdulzahra, M. K. A., Agranovich, D., Albarracin, D., <span class='self'>Altay, S.</span>, et al.",
+      title: "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+      journal: "arXiv",
+      url: "https://arxiv.org/abs/2612.12012"
+    },
+    {
+      year: 2026,
       authors: "<span class='self'>Altay, S.</span>",
       title: "Rare on Screens but on Everyone's Mind: A Systematic Review of Misinformation Prevalence, Exposure, and Concentration",
       journal: "PsyArXiv",
