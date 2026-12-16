@@ -233,7 +233,7 @@ const SITE_DATA = {
     {
       year: 2025,
       authors: "<span class='self'>Altay, S.</span>, Hoes, E. & Wojcieszak, M.",
-      title: "News on Social Media Boosts Knowledge, Belief Accuracy, and Trust: A Field Experiment on Instagram and WhatsApp",
+      title: "Following News on Social Media Boosts Knowledge, Belief Accuracy and Trust",
       journal: "Nature Human Behaviour",
       url: "https://doi.org/10.1038/s41562-025-02205-6",
       thumb: "assets/img/papers/_2025_Field_Exp_NHB.png"
@@ -241,7 +241,7 @@ const SITE_DATA = {
     {
       year: 2025,
       authors: "Pfander, J. & <span class='self'>Altay, S.</span>",
-      title: "Spotting False News and Doubting True News: A Meta-Analysis of News Judgements",
+      title: "Spotting False News and Doubting True News: A Systematic Review and Meta-Analysis of News Judgements",
       journal: "Nature Human Behaviour",
       url: "https://www.nature.com/articles/s41562-024-02086-1",
       thumb: "assets/img/papers/_2025_Meta_analysis_NHB.png"
