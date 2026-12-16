@@ -139,6 +139,13 @@ const SITE_DATA = {
   peerReviewed: [
     {
       year: 2026,
+      month: 12,
+      authors: "Navarre, A., Murphy, G., <span class='self'>Altay, S.</span>, & Greene, C.",
+      title: "Causal Inference in Misinformation Research: A Proposed Roadmap for Studying Behavioural Effects",
+      journal: "Perspectives on Psychological Science (forthcoming)"
+    },
+    {
+      year: 2026,
       month: 11,
       authors: "Szegőfi, Á., <span class='self'>Altay, S.</span> & Heintz, C.",
       title: "\u2018Flooding\u2019 using disinformation",
@@ -611,7 +618,7 @@ const SITE_DATA = {
     },
     {
       year: 2026,
-      authors: "<span class='self'>Altay, S.</span>",
+      authors: "<span class='self'>Altay, S.</span>, & Hitz, L.",
       title: "Rare on Screens but on Everyone's Mind: A Systematic Review of Misinformation Prevalence, Exposure, and Concentration",
       journal: "PsyArXiv",
       url: "https://osf.io/preprints/psyarxiv/sgvr8"
