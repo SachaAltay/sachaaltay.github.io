@@ -160,11 +160,11 @@ function renderSelectedPapers(containerId) {
 
   var selectedTitles = [
     "Misinformation on Misinformation: Conceptual and Methodological Challenges",
-    "Spotting False News and Doubting True News: A Meta-Analysis of News Judgements",
+    "Spotting False News and Doubting True News: A Systematic Review and Meta-Analysis of News Judgements",
     "Don't Panic (Yet): Assessing the Evidence and Discourse Around Generative AI and Elections",
     "Why do so Few People Share Fake News? It Hurts Their Reputation",
     "Misinformation Reloaded? Fears about the Impact of Generative AI on Misinformation are Overblown",
-    "News on Social Media Boosts Knowledge, Belief Accuracy, and Trust: A Field Experiment on Instagram and WhatsApp"
+    "Following News on Social Media Boosts Knowledge, Belief Accuracy and Trust"
   ];
 
   var allPapers = SITE_DATA.peerReviewed.concat(SITE_DATA.chapters);
