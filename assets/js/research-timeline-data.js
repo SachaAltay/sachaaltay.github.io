@@ -2,15 +2,18 @@
 // Everything else (authors, journal, year, link, thumbnail) comes from data.js, matched by title.
 // When adding a paper to data.js, add a line here with exactly the same title.
 // Papers with theme null are left off the timeline. Papers with selected: true are shown as a star.
+// A theme with topics is one row that opens into one row per topic. Cards use the topic's id.
 const RESEARCH_THEMES = [
-  { id: "impact",  label: "Prevalence and impact", detail: "of misinformation", color: "#257de0" },
-  { id: "views",   label: "Views and concerns", detail: "about misinformation",    color: "#f47230" },
-  { id: "belief",  label: "Belief and sharing", detail: "of misinformation",    color: "#00b894" },
-  { id: "fight",   label: "Interventions", detail: "against misinformation",         color: "#f2a600" },
-  { id: "news",    label: "News and social media", color: "#ee7fac" },
-  { id: "ai",      label: "Generative AI",        color: "#008a17" },
+  { id: "social",  label: "Reputation & communication", color: "#ec4647" },
   { id: "science", label: "Attitudes to science", color: "#6a4ce2" },
-  { id: "social",  label: "Reputation", detail: "and communication", color: "#ec4647" }
+  { id: "misinfo", label: "Misinformation", color: "#257de0", topics: [
+    { id: "belief", label: "Belief & sharing" },
+    { id: "impact", label: "Prevalence & impact" },
+    { id: "fight",  label: "Interventions" },
+    { id: "views",  label: "Views & concerns" }
+  ] },
+  { id: "news",    label: "News & social media", color: "#ee7fac" },
+  { id: "ai",      label: "Generative AI", color: "#008a17" }
 ];
 
 // Ongoing projects, shown in the last column. Keep titles neutral: no hypotheses, no results.

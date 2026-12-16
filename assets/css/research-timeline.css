@@ -9,6 +9,11 @@
 .rtime-detail { font-size: 12px; font-weight: 400; fill: var(--text-muted); }
 .rtime-dot .ongoing { stroke-dasharray: 3 2.5; }
 .rtime-label { font-size: 14px; font-weight: 600; fill: var(--text); }
+.rtime-label.topic { font-weight: 500; }
+.rtime-band { opacity: 0.08; }
+.rtime-toggle { cursor: pointer; outline: none; }
+.rtime-toggle:hover .rtime-label, .rtime-toggle:focus-visible .rtime-label { text-decoration: underline; }
+.rtime-chevron { fill: none; stroke: var(--text); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .rtime line { stroke: var(--border); }
 .rtime-year { font-size: 12px; fill: var(--text-muted); text-anchor: middle; }
 
