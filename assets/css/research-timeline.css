@@ -1,0 +1,38 @@
+/* === RESEARCH TIMELINE === */
+.rtime { position: relative; }
+.rtime svg { display: block; width: 100%; height: auto; overflow: visible; }
+.rtime-dot .mark { transition: r 0.15s; }
+.rtime-dot:hover .mark, .rtime-dot:focus-visible .mark { r: 10px; }
+.rtime-dot:focus-visible .mark { stroke: var(--text); }
+.rtime-dot { cursor: pointer; outline: none; }
+.rtime-detail { font-size: 12px; font-weight: 400; fill: var(--text-muted); }
+.rtime-dot .ongoing { stroke-dasharray: 3 2.5; }
+.rtime-label { font-size: 14px; font-weight: 600; fill: var(--text); }
+.rtime line { stroke: var(--border); }
+.rtime-year { font-size: 12px; fill: var(--text-muted); text-anchor: middle; }
+
+.rtime-footer { margin-top: 12px; font-size: 13px; color: var(--text-muted); }
+.rtime-key { display: inline-flex; vertical-align: middle; align-items: center; gap: 6px; margin-right: 14px; }
+.rtime-key i { width: 10px; height: 10px; border-radius: 50%; border: 2px solid #666; }
+.rtime-key i.full { background: #666; }
+
+.rtime-tip { position: absolute; z-index: 5; max-width: 260px; padding: 6px 10px; border-radius: 6px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.18); font-size: 13px; line-height: 1.35; pointer-events: none; transform: translate(-50%, -100%); }
+.rtime-tip[hidden], .rtime-card[hidden] { display: none; }
+
+.rtime-card { position: absolute; z-index: 10; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(600px, 100%); padding: 20px; border-radius: 10px; background: #fff; border: 1px solid var(--border); box-shadow: 0 10px 40px rgba(0,0,0,0.2); }
+.rtime-card-top { display: flex; gap: 18px; align-items: flex-start; }
+.rtime-card-top img { width: 180px; flex-shrink: 0; border: 1px solid var(--border); border-radius: 6px; }
+.rtime-card-theme { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: var(--text-muted); margin-bottom: 4px; padding-right: 24px; }
+.rtime-card-theme i { width: 9px; height: 9px; border-radius: 50%; }
+.rtime-card h3 { margin: 0 0 8px; font-size: 16px; line-height: 1.35; }
+.rtime-card-meta { font-size: 13px; color: var(--text-muted); line-height: 1.45; }
+.rtime-card-meta .self { font-weight: 600; color: var(--text); }
+.rtime-card-finding { margin: 12px 0; font-size: 15px; line-height: 1.5; }
+.rtime-card-link { font-size: 14px; font-weight: 600; }
+.rtime-close { position: absolute; right: 8px; top: 8px; width: 32px; height: 32px; border: 0; background: none; font-size: 20px; line-height: 1; color: var(--text-muted); cursor: pointer; }
+
+@media (max-width: 560px) {
+  .rtime-card { top: 0; transform: translate(-50%, 0); }
+  .rtime-card-top img { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .rtime * { transition: none !important; } }
