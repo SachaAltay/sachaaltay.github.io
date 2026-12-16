@@ -593,6 +593,7 @@ const SITE_DATA = {
       authors: "Mercier, H. & <span class='self'>Altay, S.</span>",
       title: "Do cultural misbeliefs cause costly behavior?",
       journal: "In Musolino, J., Hemmer, P. & Sommer, J. (Eds.) The Science of Beliefs. Cambridge University Press",
+      url: "https://hal.science/hal-03895019",
       type: "Book chapter",
       thumb: "assets/img/papers/_2022_Intuitive_reflective_beliefs.png"
     },
