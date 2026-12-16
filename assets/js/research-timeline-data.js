@@ -16,6 +16,7 @@ const RESEARCH_THEMES = [
 // Ongoing projects, shown in the last column. Keep titles neutral: no hypotheses, no results.
 const RESEARCH_PROJECTS = [
   { title: "Verifiability and belief in news",          theme: "belief" },
+  { title: "Alpha male and tradwife influencers",       theme: "news" },
   { title: "AI labels",         theme: "ai" },
   { title: "Deepfakes and trust",                       theme: "ai" }
 ];
