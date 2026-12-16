@@ -47,7 +47,7 @@ function renderResearchTimeline(containerId) {
     "<div class='rtime-stage'></div>" +
     "<div class='rtime-tip' hidden></div>" +
     "<div class='rtime-card' role='dialog' aria-label='Paper' hidden></div>" +
-    "<div class='rtime-footer'><span class='rtime-key'><i class='full'></i>Published</span><span class='rtime-key'><i></i>Preprint</span><span class='rtime-key'><svg viewBox='-11 -11 22 21'><polygon points='" + STAR + "' fill='#666'/></svg>Selected</span></div>";
+    "<div class='rtime-footer'><span class='rtime-key'><i class='full'></i>Published</span><span class='rtime-key'><i></i>Preprint</span><span class='rtime-key'><svg viewBox='-11 -11 22 21'><polygon points='" + STAR + "' fill='#666'/></svg>My favorites</span></div>";
   var stage = root.querySelector(".rtime-stage");
   var tip = root.querySelector(".rtime-tip");
   var cardBox = root.querySelector(".rtime-card");
@@ -163,7 +163,7 @@ function renderResearchTimeline(containerId) {
   }
 
   function drawDot(svg, p, color, x, y) {
-    var g = make("g", { "class": "rtime-dot", tabindex: 0, role: "button", "aria-label": p.info.title + (p.selected ? " (selected)" : ""), transform: "translate(" + x + "," + y + ")" }, svg);
+    var g = make("g", { "class": "rtime-dot", tabindex: 0, role: "button", "aria-label": p.info.title + (p.selected ? " (my favorites)" : ""), transform: "translate(" + x + "," + y + ")" }, svg);
     make("circle", { r: GAP / 2, fill: "transparent" }, g);
     if (p.selected) make("polygon", {
       "class": "mark star", points: STAR, "stroke-linejoin": "round",
