@@ -7,6 +7,7 @@ function renderResearchTimeline(containerId) {
   var NS = "http://www.w3.org/2000/svg";
   var DOT = 8;   // dot radius
   var GAP = 19;  // distance between dot centres
+  var STAR = "0,-10.4 3,-3.7 10,-3.1 4.6,1.5 6.3,8.5 0,4.6 -6.3,8.5 -4.6,1.5 -10,-3.1 -3,-3.7";  // selected papers
   var narrow;
   var selectedDot = null;
 
@@ -20,7 +21,7 @@ function renderResearchTimeline(containerId) {
       var card = cards[p.title];
       if (!card) { console.warn("Research timeline: no topic for", p.title); return; }
       if (!card.theme) return;  // deliberately left off
-      papers.push({ info: p, theme: card.theme, finding: card.finding, published: isPublished });
+      papers.push({ info: p, theme: card.theme, finding: card.finding, selected: card.selected, published: isPublished });
     });
   }
   addPapers(SITE_DATA.peerReviewed, true);
@@ -45,7 +46,7 @@ function renderResearchTimeline(containerId) {
     "<div class='rtime-stage'></div>" +
     "<div class='rtime-tip' hidden></div>" +
     "<div class='rtime-card' role='dialog' aria-label='Paper' hidden></div>" +
-    "<div class='rtime-footer'><span class='rtime-key'><i class='full'></i>Published</span><span class='rtime-key'><i></i>Preprint</span></div>";
+    "<div class='rtime-footer'><span class='rtime-key'><i class='full'></i>Published</span><span class='rtime-key'><i></i>Preprint</span><span class='rtime-key'><svg viewBox='-11 -11 22 21'><polygon points='" + STAR + "' fill='#666'/></svg>Selected</span></div>";
   var stage = root.querySelector(".rtime-stage");
   var tip = root.querySelector(".rtime-tip");
   var cardBox = root.querySelector(".rtime-card");
@@ -96,8 +97,11 @@ function renderResearchTimeline(containerId) {
         var lines = Math.ceil(cell.length / perLine);
         cell.forEach(function(p, i) {
           var line = Math.floor(i / perLine);
-          var inLine = Math.min(perLine, cell.length - line * perLine);
-          var dotX = yearX(Number(year)) + (i % perLine - (inLine - 1) / 2) * step;
+          var row = cell.slice(line * perLine, (line + 1) * perLine);
+          // Centre the row on the year, with a bit more space next to a star
+          var xs = [0];
+          for (var k = 1; k < row.length; k++) xs.push(xs[k - 1] + step + (row[k].selected || row[k - 1].selected ? 4 : 0));
+          var dotX = yearX(Number(year)) + xs[i % perLine] - xs[xs.length - 1] / 2;
           var dotY = centre + (line - (lines - 1) / 2) * GAP;
           drawDot(svg, p, t, dotX, dotY);
         });
@@ -117,9 +121,13 @@ function renderResearchTimeline(containerId) {
   }
 
   function drawDot(svg, p, theme, x, y) {
-    var g = make("g", { "class": "rtime-dot", tabindex: 0, role: "button", "aria-label": p.info.title, transform: "translate(" + x + "," + y + ")" }, svg);
+    var g = make("g", { "class": "rtime-dot", tabindex: 0, role: "button", "aria-label": p.info.title + (p.selected ? " (selected)" : ""), transform: "translate(" + x + "," + y + ")" }, svg);
     make("circle", { r: GAP / 2, fill: "transparent" }, g);
-    make("circle", {
+    if (p.selected) make("polygon", {
+      "class": "mark star", points: STAR, "stroke-linejoin": "round",
+      fill: p.published ? theme.color : "#fff", stroke: theme.color, "stroke-width": 1.5
+    }, g);
+    else make("circle", {
       "class": p.ongoing ? "mark ongoing" : "mark", r: p.published ? DOT : DOT - 1,
       fill: p.published ? theme.color : "#fff", stroke: theme.color, "stroke-width": p.published ? 0 : (p.ongoing ? 2 : 2.5)
     }, g);

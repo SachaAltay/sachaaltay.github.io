@@ -1,7 +1,8 @@
 /* === RESEARCH TIMELINE === */
 .rtime { position: relative; }
 .rtime svg { display: block; width: 100%; height: auto; overflow: visible; }
-.rtime-dot .mark { transition: r 0.15s; }
+.rtime-dot .mark { transition: r 0.15s, transform 0.15s; }
+.rtime-dot:hover .star, .rtime-dot:focus-visible .star { transform: scale(1.2); }
 .rtime-dot:hover .mark, .rtime-dot:focus-visible .mark { r: 10px; }
 .rtime-dot:focus-visible .mark { stroke: var(--text); }
 .rtime-dot { cursor: pointer; outline: none; }
@@ -15,6 +16,7 @@
 .rtime-key { display: inline-flex; vertical-align: middle; align-items: center; gap: 6px; margin-right: 14px; }
 .rtime-key i { width: 10px; height: 10px; border-radius: 50%; border: 2px solid #666; }
 .rtime-key i.full { background: #666; }
+.rtime .rtime-key svg { width: 15px; height: 15px; }
 
 .rtime-tip { position: absolute; z-index: 5; max-width: 260px; padding: 6px 10px; border-radius: 6px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.18); font-size: 13px; line-height: 1.35; pointer-events: none; transform: translate(-50%, -100%); }
 .rtime-tip[hidden], .rtime-card[hidden] { display: none; }

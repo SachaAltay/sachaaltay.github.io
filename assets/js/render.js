@@ -153,28 +153,6 @@ function renderPubCards(container, papers) {
   });
 }
 
-// === SELECTED PAPERS (curated favorites) ===
-function renderSelectedPapers(containerId) {
-  var container = document.getElementById(containerId);
-  if (!container) return;
-
-  var selectedTitles = [
-    "Misinformation on Misinformation: Conceptual and Methodological Challenges",
-    "Spotting False News and Doubting True News: A Systematic Review and Meta-Analysis of News Judgements",
-    "Don't Panic (Yet): Assessing the Evidence and Discourse Around Generative AI and Elections",
-    "Why do so Few People Share Fake News? It Hurts Their Reputation",
-    "Misinformation Reloaded? Fears about the Impact of Generative AI on Misinformation are Overblown",
-    "Following News on Social Media Boosts Knowledge, Belief Accuracy and Trust"
-  ];
-
-  var allPapers = SITE_DATA.peerReviewed.concat(SITE_DATA.chapters);
-  var selected = selectedTitles.map(function(title) {
-    return allPapers.find(function(p) { return p.title === title; });
-  }).filter(function(p) { return p && p.thumb; });
-
-  renderPubCards(container, selected);
-}
-
 // === PUBLICATION PREVIEW GRID (recent) ===
 function renderPubPreviewGrid(containerId) {
   var container = document.getElementById(containerId);
@@ -521,7 +499,6 @@ document.addEventListener("DOMContentLoaded", function() {
   renderFeaturedTalks("featured-talks");
   renderPressCarousel(document.getElementById("press-carousel-standalone"));
   renderPodcastCarousel("podcast-carousel");
-  renderSelectedPapers("selected-papers");
   renderPubPreviewGrid("pub-preview-grid");
   renderPublications("publications-content");
   renderPresentations("presentations-content");
